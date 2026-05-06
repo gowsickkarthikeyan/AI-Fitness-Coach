@@ -1,0 +1,63 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;600;700&family=Crimson+Pro:ital,wght@0,400;0,600;1,400&display=swap');
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  background: #0a0a0f;
+  color: #f1f5f9;
+  font-family: 'DM Sans', system-ui, sans-serif;
+}
+
+::-webkit-scrollbar { width: 4px; }
+::-webkit-scrollbar-track { background: #0a0a0f; }
+::-webkit-scrollbar-thumb { background: #fb923c55; border-radius: 2px; }
+
+input:focus, textarea:focus { outline: none; }
+
+/* ── Hover utilities ── */
+.tab-btn:hover     { background: #1e293b !important; }
+.card:hover        { transform: translateY(-2px); box-shadow: 0 8px 32px #fb923c12; }
+.workout-day:hover { background: #1e293b !important; }
+.send-btn:hover    { opacity: 0.88; }
+.auth-link:hover   { color: #fb923c !important; }
+.btn-ghost:hover   { background: #1e293b !important; }
+
+/* ── Auth form animations ── */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(24px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes pulse-ring {
+  0%   { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(251,146,60,.5); }
+  70%  { transform: scale(1);    box-shadow: 0 0 0 10px rgba(251,146,60,0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(251,146,60,0); }
+}
+@keyframes shimmer {
+  0%   { background-position: -400px 0; }
+  100% { background-position:  400px 0; }
+}
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.fade-up { animation: fadeUp 0.5s ease both; }
+.fade-up-1 { animation: fadeUp 0.5s 0.05s ease both; }
+.fade-up-2 { animation: fadeUp 0.5s 0.10s ease both; }
+.fade-up-3 { animation: fadeUp 0.5s 0.15s ease both; }
+.fade-up-4 { animation: fadeUp 0.5s 0.20s ease both; }
+.fade-up-5 { animation: fadeUp 0.5s 0.25s ease both; }
+
+.spinner {
+  width: 20px; height: 20px;
+  border: 2px solid #ffffff44;
+  border-top-color: #fff;
+  border-radius: 50%;
+  animation: spin 0.7s linear infinite;
+  display: inline-block;
+}
